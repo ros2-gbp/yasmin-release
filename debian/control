@@ -1,0 +1,12 @@
+Source: ros-humble-yasmin-pcl
+Section: misc
+Priority: optional
+Maintainer: "Maik Knof" <maik.knof@gmx.de>
+Build-Depends: debhelper (>= 9.0.0), libpcl-dev, ros-humble-ament-cmake, ros-humble-ament-cmake-gtest <!nocheck>, ros-humble-pcl-conversions, ros-humble-pluginlib, ros-humble-sensor-msgs, ros-humble-yasmin, ros-humble-ros-workspace
+Homepage: https://index.ros.org/p/yasmin_pcl/#humble
+Standards-Version: 3.9.2
+
+Package: ros-humble-yasmin-pcl
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libpcl-apps1.12, libpcl-common1.12, libpcl-dev, libpcl-features1.12, libpcl-filters1.12, libpcl-io1.12, libpcl-kdtree1.12, libpcl-keypoints1.12, libpcl-ml1.12, libpcl-octree1.12, libpcl-outofcore1.12, libpcl-people1.12, libpcl-recognition1.12, libpcl-registration1.12, libpcl-sample-consensus1.12, libpcl-search1.12, libpcl-segmentation1.12, libpcl-stereo1.12, libpcl-surface1.12, libpcl-tracking1.12, libpcl-visualization1.12, ros-humble-pcl-conversions, ros-humble-pluginlib, ros-humble-sensor-msgs, ros-humble-yasmin, ros-humble-ros-workspace
+Description: PCL-based reusable YASMIN states for PointCloud2 conversion, file I/O, and filtering.

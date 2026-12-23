@@ -1,0 +1,12 @@
+Source: ros-rolling-yasmin-pcl
+Section: misc
+Priority: optional
+Maintainer: "Maik Knof" <maik.knof@gmx.de>
+Build-Depends: debhelper (>= 9.0.0), libpcl-dev, ros-rolling-ament-cmake, ros-rolling-ament-cmake-gtest <!nocheck>, ros-rolling-pcl-conversions, ros-rolling-pluginlib, ros-rolling-sensor-msgs, ros-rolling-yasmin, ros-rolling-ros-workspace
+Homepage: https://index.ros.org/p/yasmin_pcl/#rolling
+Standards-Version: 3.9.2
+
+Package: ros-rolling-yasmin-pcl
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libpcl-apps1.15, libpcl-common1.15, libpcl-dev, libpcl-features1.15, libpcl-filters1.15, libpcl-io1.15, libpcl-kdtree1.15, libpcl-keypoints1.15, libpcl-ml1.15, libpcl-octree1.15, libpcl-outofcore1.15, libpcl-people1.15, libpcl-recognition1.15, libpcl-registration1.15, libpcl-sample-consensus1.15, libpcl-search1.15, libpcl-segmentation1.15, libpcl-stereo1.15, libpcl-surface1.15, libpcl-tracking1.15, libpcl-visualization1.15, ros-rolling-pcl-conversions, ros-rolling-pluginlib, ros-rolling-sensor-msgs, ros-rolling-yasmin, ros-rolling-ros-workspace
+Description: PCL-based reusable YASMIN states for PointCloud2 conversion, file I/O, and filtering.

@@ -1,3 +1,36 @@
+## yasmin (lyrical) - 6.1.5-1
+
+The packages in the `yasmin` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --rosdistro lyrical yasmin` on `Wed, 23 Dec 2026 15:50:10 -0000`
+
+These packages were released:
+- `yasmin`
+- `yasmin_cli`
+- `yasmin_demos`
+- `yasmin_editor`
+- `yasmin_factory`
+- `yasmin_msgs`
+- `yasmin_pcl`
+- `yasmin_plugins_manager`
+- `yasmin_ros`
+- `yasmin_viewer`
+
+Version of package(s) in repository `yasmin`:
+
+- upstream repository: https://github.com/uleroboticsgroup/yasmin.git
+- release repository: https://github.com/ros2-gbp/yasmin-release.git
+- rosdistro version: `6.1.4-1`
+- old version: `6.1.4-1`
+- new version: `6.1.5-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## yasmin (jazzy) - 6.1.5-1
 
 The packages in the `yasmin` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release --rosdistro jazzy yasmin` on `Wed, 23 Dec 2026 15:45:53 -0000`
